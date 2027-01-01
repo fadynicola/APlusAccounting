@@ -1,3 +1,13 @@
 {
-  "updates": []
+  "updates": [
+    {
+      "id": "release_0.22.231",
+      "version": "0.22.231",
+      "title": "Print Design fit-to-page + system-wide Display language",
+      "notes": "Print Design preview now fits the whole page (width and height) in the panel with no scrollbars, centred. New system-wide Display language setting (Company Specifications: English / Arabic / Both) now drives the app's existing language.js everywhere - document templates, Print Design, the main menu - instead of a hidden per-browser toggle.",
+      "file": "https://raw.githubusercontent.com/fadynicola/APlusAccounting/main/packages/release_0.22.231.hevanupd",
+      "sha256": "3d46a5ce50845e9c8814f15f5a8326ffeff80dc41f48819e985fa1b16243b55f",
+      "size": 775873
+    }
+  ]
 }
